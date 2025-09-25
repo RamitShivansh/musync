@@ -1,0 +1,7 @@
+ytmusicapi>=0.25.1
+rapidfuzz>=3.8.1
+requests>=2.32.3
+PyJWT>=2.9.0
+typer[all]>=0.12.5
+spotipy>=2.24.0
+python-dotenv>=1.0.1
